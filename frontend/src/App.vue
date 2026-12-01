@@ -182,6 +182,7 @@ async function logout() {
         </div>
         <div class="container footer-bottom">
         <p>© 2026 SisaBaik</p>
+        <p>Developed by Hanifa Nurul Khaira (23367027) - Bisnis Digital</p>
         <p>Kesempatan kedua untuk makanan yang masih bernilai.</p>
         </div>
     </footer>
